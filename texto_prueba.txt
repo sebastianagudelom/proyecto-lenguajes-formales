@@ -1,0 +1,64 @@
+TEXTO DE PRUEBA PARA ESCÁNER DE PATRONES
+==========================================
+
+Este archivo contiene diversos patrones para probar el analizador léxico del proyecto de Lenguajes Formales.
+
+CORREOS ELECTRÓNICOS:
+- Contacto principal: admin@universidad.edu.co
+- Soporte técnico: soporte.tecnico@uniquindio.edu.co
+- Información general: info@ejemplo.com
+- Usuario con símbolos: usuario.nombre+tag@sub-dominio.co
+
+URLs Y ENLACES WEB:
+- Sitio oficial: https://www.uniquindio.edu.co
+- Documentación Python: https://docs.python.org/3/library/re.html
+- Tutorial regex: http://regex101.com/tutorial
+- GitHub proyecto: https://github.com/usuario/proyecto-lenguajes
+
+TELÉFONOS COLOMBIANOS:
+- Celular con prefijo: +57 311 555 7788
+- Celular sin prefijo: 3201234567
+- Otro formato: 300-123-4567
+- Teléfono Armenia: +57 320 456 7890
+
+FECHAS IMPORTANTES:
+- Inicio proyecto: 15/04/2025
+- Entrega final: 30/11/2025
+- Fecha bisiesto: 29/02/2024
+- Formato alternativo: 01-01-2025
+
+CEDULAS DE CIUDADANIA:
+- Estudiante 1: 1032456789
+- Estudiante 2: 12345678
+- Estudiante 3: 987654321
+- Estudiante 4: 1098765432
+
+CODIGOS POSTALES:
+- Armenia: 630001
+- Bogota: 110001
+- Medellin: 050001
+- Cali: 760001
+
+PLACAS DE VEHÍCULOS:
+- Auto particular: ABC123
+- Moto: AB123C
+- Auto público: DEF456
+- Otra moto: XY789Z
+- Con guion: GHI-789
+
+DATOS MEZCLADOS EN CONTEXTO:
+El estudiante con cedula 1032456789 puede ser contactado en el correo estudiante@universidad.edu.co
+o al numero +57 311 555 7788. Su vehiculo con placa ABC123 esta registrado en la direccion
+codigo postal 630001. Para mas informacion visitar https://www.portal.edu.co antes del 30/11/2025.
+
+CASOS INVALIDOS (NO DEBEN DETECTARSE):
+- Email sin @: usuarioejemplo.com
+- URL sin protocolo: www.ejemplo.com
+- Telefono corto: 310123
+- Fecha imposible: 32/13/2025
+- Cedula trivial: 0000000
+- Cedula corta: 123456
+- Codigo postal corto: 63001
+- Placa incorrecta: A1B2C3
+
+FIN DEL ARCHIVO DE PRUEBA
